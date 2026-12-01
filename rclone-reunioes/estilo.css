@@ -1,0 +1,10 @@
+:root{--fundo:#f6f8f8;--tinta:#13262c;--suave:#4a6066;--acento:#146c7b;--linha:#d2dede}
+@media (prefers-color-scheme:dark){:root{--fundo:#0c1a1f;--tinta:#dce8e9;--suave:#a3b8bc;--acento:#5cb3c2;--linha:#1e3841;color-scheme:dark}}
+body{margin:0;background:var(--fundo);color:var(--tinta);font:17px/1.6 Georgia,"Charter",serif}
+main{max-width:62ch;margin:0 auto;padding:48px max(16px,4vw)}
+h1{font-size:1.6rem;line-height:1.2;margin:0 0 6px}
+.sub{font-family:system-ui,sans-serif;font-size:.85rem;color:var(--suave);margin:0 0 28px}
+h2{font-size:1.1rem;margin:28px 0 6px}
+p,li{margin:0 0 12px}
+a{color:var(--acento)}
+footer{border-top:1px solid var(--linha);margin-top:36px;padding-top:14px;font-family:system-ui,sans-serif;font-size:.8rem;color:var(--suave)}
